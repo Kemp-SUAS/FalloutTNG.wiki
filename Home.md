@@ -1,10 +1,1 @@
-  This defines all the roles each contributor has in the program.
-
-Faduma Ahmed: 
-
-Mohid Aslam:
-
-Kieran Wilson:
-
-Simar Pal Kalsi:
-
+Please refer to the wiki in the project folder in FalloutTNG/Vault-1310/home.html  . By accessing the HTML file and opening the file with a internet browser you can view the detailed analysis of our code. 
